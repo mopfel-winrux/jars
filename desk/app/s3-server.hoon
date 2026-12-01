@@ -724,8 +724,9 @@
       ``json+!>(json)
     ::
     ::  .^(noun %gx /=s3-server=/buckets/noun)
+    ::  .^(json %gx /=s3-server=/buckets/json)
     [%x %buckets ~]
-      ``noun+!>(~(key by store))
+      ``s3-buckets+!>(~(key by store))
     ::
     ::  .^(? %gx /=s3-server=/bucket/[name]/noun)
     [%x %bucket name=@ ~]
